@@ -7,33 +7,23 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for taking the time to fill out this feature or enhancement request!
-  - type: input
-    id: contact
-    attributes:
-      label: Contact Details
-      description: How can we get in touch with you if we need more info?
-      placeholder: ex. email@example.com
-    validations:
-      required: false
-  - type: checkboxes
-    attributes:
-      label: Is there an existing request for this?
-      description: Please search to see if an issue already exists for the feature or enhancement you are requesting.
-      options:
-      - label: I have searched the existing issues
-        required: true
+        **Thanks for taking the time to fill out this feature or enhancement request!**
+
+        Before creating this request, please search to see if an issue already exists for the feature or enhancement you are requesting.
+
+        > [!WARNING]
+        > Before submitting the request, please make sure to remove any sensitive information from the descriptions, screenshots and any attached files.
   - type: textarea
     attributes:
       label: Requested feature or enhancement
-      description: A concise description of what you would like to see added or improved.
+      description: Please provide a description of what you would like to see added or improved.
     validations:
       required: true
   - type: textarea
     id: additional-info
     attributes:
       label: Additional Information
-      description: Any additional information we should know?
+      description: Is there any additional information we should know?
       placeholder: Is there anything else that might help us implement the requested changes?
       value: "No additional information."
     validations:
@@ -41,7 +31,7 @@ body:
   - type: upload
     id: screenshots
     attributes:
-      label: Upload images
-      description: If applicable, add screenshots or images to help explain your request.
+      label: Upload images and attachments
+      description: If applicable, please add screenshots, images or other files as applicable to help explain your request.
     validations:
       required: false

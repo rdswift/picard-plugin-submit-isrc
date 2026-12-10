@@ -7,42 +7,32 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for taking the time to fill out this bug report!
-  - type: input
-    id: contact
-    attributes:
-      label: Contact Details
-      description: How can we get in touch with you if we need more info?
-      placeholder: ex. email@example.com
-    validations:
-      required: false
-  - type: checkboxes
-    attributes:
-      label: Is there an existing issue for this?
-      description: Please search to see if an issue already exists for the bug you encountered.
-      options:
-      - label: I have searched the existing issues
-        required: true
+        **Thanks for taking the time to fill out this bug report!**
+
+        Before creating this report, please search to see if an issue already exists for the problem that you are experiencing.
+
+        > [!WARNING]
+        > Before submitting the report, please make sure to remove any sensitive information from the configuration settings, log output, screenshots and any attached files.
   - type: textarea
     attributes:
       label: Current Behavior
-      description: A concise description of what you're experiencing.
+      description: Please provide a description of what you're experiencing.
     validations:
       required: true
   - type: textarea
     attributes:
       label: Expected Behavior
-      description: A concise description of what you expected to happen.
+      description: Please provide a description of what you expected to happen.
     validations:
       required: true
   - type: textarea
     attributes:
       label: Steps To Reproduce
-      description: Steps to reproduce the behavior.
+      description: Please provide the steps to reproduce the behavior. This will help us identify the problem and find a solution. Please include any relevant information such as environment, related configuration option settings, and commands used.
       placeholder: |
         1. In this environment...
-        1. With this config...
-        1. Run '...'
+        1. With these configuration settings...
+        1. Do...
         1. See error...
     validations:
       required: false
@@ -65,7 +55,7 @@ body:
     id: additional-info
     attributes:
       label: Additional Information
-      description: Any additional information we should know?
+      description: Is there any additional information we should know? This could include things like other plugins you have installed, albums loaded (link or MBID), or any other information that might help us reproduce and identify the problem.
       placeholder: Is there anything else that might help us identify the problem?
       value: "No additional information."
     validations:
@@ -79,7 +69,7 @@ body:
   - type: upload
     id: screenshots
     attributes:
-      label: Upload screenshots
-      description: If applicable, add screenshots to help explain your problem.
+      label: Upload images and attachments
+      description: If applicable, please add screenshots, images or other files as applicable to help explain the problem.
     validations:
       required: false
